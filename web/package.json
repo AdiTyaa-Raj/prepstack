@@ -1,0 +1,47 @@
+{
+  "name": "prepstack-web",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && cp dist/index.html dist/404.html",
+    "typecheck": "tsc -p .",
+    "preview": "vite preview",
+    "check:mermaid": "node scripts/check-mermaid.mjs"
+  },
+  "dependencies": {
+    "@codemirror/commands": "^6.11.1",
+    "@codemirror/lang-cpp": "^6.0.3",
+    "@codemirror/language": "^6.12.4",
+    "@codemirror/state": "^6.7.6",
+    "@codemirror/view": "^6.43.13",
+    "@excalidraw/excalidraw": "^0.18.1",
+    "@lezer/highlight": "^1.2.5",
+    "codemirror": "^6.0.2",
+    "dompurify": "^3.4.16",
+    "firebase": "^12.19.0",
+    "highlight.js": "^11.12.0",
+    "marked": "^18.0.14",
+    "mermaid": "^12.0.0",
+    "pdfjs-dist": "^6.3.289",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "react-markdown": "^10.1.0",
+    "react-router-dom": "^7.18.4",
+    "remark-gfm": "^4.0.1",
+    "yaml": "^2.9.1"
+  },
+  "devDependencies": {
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.1.1",
+    "fflate": "^0.8.3",
+    "jsdom": "^29.1.1",
+    "pyodide": "^314.0.7",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.1"
+  }
+}
